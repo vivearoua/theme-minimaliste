@@ -17,6 +17,9 @@ function theme_enqueue_styles() {
     
     // Enqueue du script pour le menu mobile
     wp_enqueue_script('mobile-menu', get_template_directory_uri() . '/assets/js/mobile-menu.js', array(), '1.0.0', true);
+    
+    // Enqueue du script pour la recherche expandable
+    wp_enqueue_script('search-toggle', get_template_directory_uri() . '/js/search-toggle.js', array(), '1.0.0', true);
 }
 add_action('wp_enqueue_scripts', 'theme_enqueue_styles');
 

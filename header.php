@@ -9,6 +9,7 @@
     <header class="site-header">
         <div class="container top-header">
             <div class="header-content">
+                <!-- Logo à gauche -->
                 <div class="site-branding">
                     <div class="logo">
                         <span class="logo-icon">📋</span>
@@ -27,47 +28,61 @@
                         <?php endif; ?>
                     </div>
                 </div>
-                <div class="header-search">
-                    <form role="search" method="get" class="search-form" action="<?php echo esc_url(home_url('/')); ?>">
-                        <input type="search" class="search-field" placeholder="Rechercher une notice..." value="<?php echo get_search_query(); ?>" name="s">
-                        <button type="submit" class="search-submit">🔍</button>
-                    </form>
+
+                <!-- Menu au centre -->
+                <nav class="main-navigation desktop-menu">
+                    <?php
+                    wp_nav_menu(array(
+                        'theme_location' => 'primary',
+                        'container' => false,
+                        'menu_class' => 'menu'
+                    ));
+                    ?>
+                </nav>
+
+                <!-- Icône de recherche à droite -->
+                <div class="header-search-container">
+                    <button class="search-toggle" aria-label="Rechercher">
+                        <span class="search-icon">🔍</span>
+                    </button>
+                    <div class="search-form-container" style="display: none;">
+                        <form role="search" method="get" class="search-form" action="<?php echo esc_url(home_url('/')); ?>">
+                            <input type="search" class="search-field" placeholder="Rechercher..." value="<?php echo get_search_query(); ?>" name="s">
+                            <button type="submit" class="search-submit">🔍</button>
+                            <button type="button" class="search-close" aria-label="Fermer">×</button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Menu Mobile -->
+                <div class="mobile-menu-container">
+                    <button class="mobile-menu-toggle" aria-label="Menu">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </button>
+                    
+                    <nav class="mobile-navigation" id="mobile-menu">
+                        <div class="mobile-menu-header">
+                            <span class="mobile-menu-title">Menu</span>
+                            <button class="mobile-menu-close" aria-label="Fermer">×</button>
+                        </div>
+                        <div class="mobile-menu-content">
+                            <?php
+                            wp_nav_menu(array(
+                                'theme_location' => 'primary',
+                                'container' => false,
+                                'menu_class' => 'mobile-menu-list'
+                            ));
+                            ?>
+                        </div>
+                    </nav>
+                    
+                    <div class="mobile-menu-overlay"></div>
                 </div>
             </div>
-            
-            <!-- Menu Desktop -->
-            <nav class="main-navigation desktop-menu">
-                <?php
-                wp_nav_menu(array(
-                    'theme_location' => 'primary',
-                    'container' => false,
-                    'menu_class' => 'menu'
-                ));
-                ?>
-            </nav>
-            
-            <!-- Menu Mobile -->
-            <div class="mobile-menu-container">
-                <button class="mobile-menu-toggle" aria-label="Menu">
-                    <span class="hamburger-line"></span>
-                    <span class="hamburger-line"></span>
-                    <span class="hamburger-line"></span>
-                </button>
-                
-                <nav class="mobile-navigation" id="mobile-menu">
-                    <div class="mobile-menu-header">
-                        <span class="mobile-menu-title">Menu</span>
-                        <button class="mobile-menu-close" aria-label="Fermer">×</button>
-                    </div>
-                    <div class="mobile-menu-content">
-                        <?php
-                        wp_nav_menu(array(
-                            'theme_location' => 'primary',
-                            'container' => false,
-                            'menu_class' => 'mobile-menu-list'
-                        ));
-                        ?>
-                    </div>
+        </div>
+    </header>
                 </nav>
                 
                 <div class="mobile-menu-overlay"></div>
