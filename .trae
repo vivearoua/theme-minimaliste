@@ -1,0 +1,15 @@
+{
+  "server": {
+    "url": "https://unprimitivistic-venomless-melodi.ngrok-free.dev/"
+  },
+  "rules": {
+    "preview": {
+      "enabled": true,
+      "auto_open": true
+    },
+    "development": {
+      "hot_reload": true,
+      "debug": false
+    }
+  }
+}

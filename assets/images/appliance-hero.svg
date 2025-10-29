@@ -1,0 +1,48 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#f8f9fa" rx="12"/>
+  
+  <!-- Washing Machine Body -->
+  <rect x="80" y="60" width="240" height="200" fill="#e9ecef" rx="8" stroke="#dee2e6" stroke-width="2"/>
+  
+  <!-- Door -->
+  <circle cx="200" cy="140" r="60" fill="#ffffff" stroke="#4A90E2" stroke-width="3"/>
+  <circle cx="200" cy="140" r="45" fill="none" stroke="#6c757d" stroke-width="1"/>
+  <circle cx="200" cy="140" r="8" fill="#4A90E2"/>
+  
+  <!-- Control Panel -->
+  <rect x="100" y="80" width="200" height="30" fill="#ffffff" rx="4" stroke="#dee2e6" stroke-width="1"/>
+  
+  <!-- Buttons -->
+  <circle cx="130" cy="95" r="6" fill="#4A90E2"/>
+  <circle cx="160" cy="95" r="6" fill="#6BB6FF"/>
+  <circle cx="190" cy="95" r="6" fill="#87CEEB"/>
+  
+  <!-- Display -->
+  <rect x="220" y="87" width="60" height="16" fill="#2c3e50" rx="2"/>
+  <text x="250" y="98" text-anchor="middle" fill="#4A90E2" font-family="Arial, sans-serif" font-size="8">00:30</text>
+  
+  <!-- Legs -->
+  <rect x="90" y="250" width="8" height="20" fill="#6c757d"/>
+  <rect x="302" y="250" width="8" height="20" fill="#6c757d"/>
+  
+  <!-- Manual/Document Icon -->
+  <g transform="translate(320, 40)">
+    <rect x="0" y="0" width="60" height="80" fill="#ffffff" rx="4" stroke="#4A90E2" stroke-width="2"/>
+    <line x1="10" y1="15" x2="50" y2="15" stroke="#4A90E2" stroke-width="2"/>
+    <line x1="10" y1="25" x2="45" y2="25" stroke="#6c757d" stroke-width="1"/>
+    <line x1="10" y1="35" x2="50" y2="35" stroke="#6c757d" stroke-width="1"/>
+    <line x1="10" y1="45" x2="40" y2="45" stroke="#6c757d" stroke-width="1"/>
+    <line x1="10" y1="55" x2="45" y2="55" stroke="#6c757d" stroke-width="1"/>
+    <line x1="10" y1="65" x2="35" y2="65" stroke="#6c757d" stroke-width="1"/>
+  </g>
+  
+  <!-- Search Icon -->
+  <g transform="translate(30, 40)">
+    <circle cx="15" cy="15" r="12" fill="none" stroke="#4A90E2" stroke-width="3"/>
+    <line x1="25" y1="25" x2="35" y2="35" stroke="#4A90E2" stroke-width="3"/>
+  </g>
+  
+  <!-- Title -->
+  <text x="200" y="30" text-anchor="middle" fill="#2c3e50" font-family="Arial, sans-serif" font-size="16" font-weight="bold">Notice d'emploi</text>
+</svg>
